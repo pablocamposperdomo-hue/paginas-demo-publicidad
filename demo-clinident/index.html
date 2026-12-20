@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinident — Clínica dental</title>
+<meta name="description" content="Clinident: Clínica dental. Pide y cotiza directo por WhatsApp.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--acc:#0284c7;--acc2:#0c4a6e}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#f6f7f9;color:#0f172a;line-height:1.55}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(10,10,12,.82);backdrop-filter:blur(8px);color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center}
+.topbar b{font-size:.98rem;letter-spacing:.2px}
+.topbar a{color:#fff;text-decoration:none;background:#22c55e;padding:7px 14px;border-radius:999px;font-weight:700;font-size:.85rem}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#111}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.88) 100%)}
+.hero .inner{position:relative;padding:34px 22px 40px;max-width:760px;margin:0 auto;width:100%}
+.badge{display:inline-block;background:var(--acc);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.hero h1{font-size:2.6rem;line-height:1.05;margin:14px 0 8px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero p.sub{font-size:1.12rem;opacity:.95;max-width:520px}
+.ciudad{display:inline-flex;align-items:center;gap:5px;margin-top:12px;background:rgba(255,255,255,.16);padding:5px 13px;border-radius:999px;font-size:.9rem}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn-wa{display:inline-flex;align-items:center;gap:9px;background:#22c55e;color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:14px 24px;border-radius:14px;box-shadow:0 8px 22px rgba(34,197,94,.4)}
+.btn-fb{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff;text-decoration:none;font-weight:700;font-size:1rem;padding:14px 20px;border-radius:14px}
+main{max-width:760px;margin:0 auto;padding:34px 20px 8px}
+h2{font-size:1.45rem;margin-bottom:6px}
+.lead{color:#475569;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:36px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero h1{font-size:2.1rem}}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;display:flex;gap:13px;align-items:flex-start;box-shadow:0 2px 8px rgba(15,23,42,.05)}
+.card .ic{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center}
+.card span{font-weight:600;font-size:1rem;padding-top:8px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:36px}
+.gal img{width:100%;height:210px;object-fit:cover;border-radius:16px;display:block}
+@media(max-width:560px){.gal img{height:150px}}
+.atencion{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border-radius:20px;padding:26px 24px;margin-bottom:36px}
+.atencion h2{color:#fff}
+.atencion p{opacity:.94}
+.contacto{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:26px 24px;margin-bottom:36px}
+.contacto .row{display:flex;align-items:center;gap:10px;margin:12px 0;font-size:1.05rem}
+.contacto a{color:var(--acc);font-weight:700;text-decoration:none}
+footer{text-align:center;color:#64748b;font-size:.8rem;padding:10px 20px 96px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="topbar"><b>Clinident</b><a href="https://wa.me/528661714020" target="_blank" rel="noopener">WhatsApp</a></div>
+<section class="hero">
+<img class="bg" src="img/hero.jpg" alt="Clinident">
+<div class="shade"></div>
+<div class="inner">
+<span class="badge">Clínica dental</span>
+<h1>Clinident</h1>
+<p class="sub">Atención dental profesional para ti y tu familia. Agenda tu cita en un mensaje.</p>
+
+<div class="cta">
+<a class="btn-wa" href="https://wa.me/528661714020" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C23.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.1 8.15-8.1 4.5 0 8.14 3.63 8.14 8.1 0 4.46-3.64 8.12-8.14 8.12zm4.46-6.08c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.78.97-.14.17-.29.19-.53.07-.25-.13-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.14-.24-.01-.38.11-.5.11-.11.24-.29.37-.43.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.45-.6 1.76-1.18.31-.58.31-1.08.22-1.18-.09-.1-.23-.16-.47-.28z"/></svg> Pedir por WhatsApp</a>
+<a class="btn-fb" href="https://www.facebook.com/ClinidentOrtho" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.58-1.56h1.7V4.14c-.29-.04-1.3-.13-2.47-.13-2.44 0-4.11 1.49-4.11 4.23v2.36H7.44v3.2h2.76V22h3.3z"/></svg> Facebook</a>
+</div>
+</div>
+</section>
+<main>
+<h2>Servicios</h2>
+<p class="lead">Esto es lo que Clinident tiene para ti. Pide, cotiza o agenda directo por WhatsApp, sin intermediarios.</p>
+<div class="grid">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><span>Revisión y diagnóstico dental</span></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><span>Limpieza dental</span></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><span>Resinas y coronas</span></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><span>Extracciones</span></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><span>Agenda tu cita por WhatsApp</span></div>
+</div>
+<h2>Galería</h2>
+<p class="lead">Un vistazo al trabajo y los productos de este giro.</p>
+<div class="gal">
+<img src="img/g1.jpg" alt="Clinident" loading="lazy">
+<img src="img/g2.jpg" alt="Clinident" loading="lazy">
+<img src="img/g3.jpg" alt="Clinident" loading="lazy">
+</div>
+<section class="atencion">
+<h2>Atención y pedidos</h2>
+<p>Atendemos tus pedidos, cotizaciones y citas por WhatsApp. Escríbenos al <strong>866 171 4020</strong> y el negocio te confirma disponibilidad y horario en el momento. Sin compromiso.</p>
+</section>
+<section class="contacto">
+<h2>Contacto</h2>
+
+<div class="row"><svg viewBox="0 0 24 24" width="20" height="20" fill="#22c55e" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C23.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.1 8.15-8.1 4.5 0 8.14 3.63 8.14 8.1 0 4.46-3.64 8.12-8.14 8.12zm4.46-6.08c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.78.97-.14.17-.29.19-.53.07-.25-.13-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.14-.24-.01-.38.11-.5.11-.11.24-.29.37-.43.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.45-.6 1.76-1.18.31-.58.31-1.08.22-1.18-.09-.1-.23-.16-.47-.28z"/></svg> WhatsApp: <a href="https://wa.me/528661714020" target="_blank" rel="noopener">866 171 4020</a></div>
+<div class="row"><svg viewBox="0 0 24 24" width="20" height="20" fill="#1877f2" aria-hidden="true"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.58-1.56h1.7V4.14c-.29-.04-1.3-.13-2.47-.13-2.44 0-4.11 1.49-4.11 4.23v2.36H7.44v3.2h2.76V22h3.3z"/></svg> <a href="https://www.facebook.com/ClinidentOrtho" target="_blank" rel="noopener">Página de Facebook del negocio</a></div>
+</section>
+</main>
+<footer>Página de muestra preparada para Clinident · Publicidad Teziutlán</footer>
+<a class="fab" href="https://wa.me/528661714020" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C23.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.1 8.15-8.1 4.5 0 8.14 3.63 8.14 8.1 0 4.46-3.64 8.12-8.14 8.12zm4.46-6.08c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.78.97-.14.17-.29.19-.53.07-.25-.13-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.14-.24-.01-.38.11-.5.11-.11.24-.29.37-.43.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.35-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.45-.6 1.76-1.18.31-.58.31-1.08.22-1.18-.09-.1-.23-.16-.47-.28z"/></svg></a>
+</body>
+</html>
